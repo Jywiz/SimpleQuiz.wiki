@@ -10,7 +10,9 @@ There are questions that may require the user to either choose from a list of an
 
 This quiz is designed to be used by anyone who wants to check if they know their movies and to have fun!
 
+***
+
 ## Screenshots of the application
 
-Main screen:
 ![Mains](https://github.com/Jywiz/SimpleQuiz/blob/master/img/scrn1.png)
+Main screen
