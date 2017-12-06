@@ -19,3 +19,9 @@ Main screen
 
 ![SampleQstn](https://github.com/Jywiz/SimpleQuiz/blob/master/img/scrn2.png)
 Example of a question
+
+![SampleQstn2](https://github.com/Jywiz/SimpleQuiz/blob/master/img/scrn3.png)
+Another example
+
+![Ending](https://github.com/Jywiz/SimpleQuiz/blob/master/img/scrn4.png)
+Final screen
