@@ -11,6 +11,15 @@ This quiz is designed to be used by anyone who wants to check if they know their
 
 ***
 
+## Installing instructions
+
+1. Download the files from the repository
+2. Open the files in Eclipse
+3. Press run
+4. Enjoy!
+
+***
+
 ## Screenshots of the application
 
 ![Mains](https://github.com/Jywiz/SimpleQuiz/blob/master/img/scrn1.png)
