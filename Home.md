@@ -16,3 +16,6 @@ This quiz is designed to be used by anyone who wants to check if they know their
 
 ![Mains](https://github.com/Jywiz/SimpleQuiz/blob/master/img/scrn1.png)
 Main screen
+
+![SampleQstn](https://github.com/Jywiz/SimpleQuiz/blob/master/img/scrn2.png)
+Example of a question
