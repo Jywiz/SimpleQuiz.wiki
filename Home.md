@@ -1,4 +1,3 @@
-# SimpleQuiz Home
 
 Welcome to the SimpleQuiz wiki.
 My SimpleQuiz works with JFrame and I used windowbuilder in Eclipse to build it.
