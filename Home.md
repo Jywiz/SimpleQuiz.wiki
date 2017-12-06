@@ -1,0 +1,17 @@
+# SimpleQuiz Home
+
+Welcome to the SimpleQuiz wiki.
+My SimpleQuiz works with JFrame and I used windowbuilder in Eclipse to build it.
+
+SimpleQuiz is a movie quiz -game, where the user tests his/hers knowledge about movies.
+The quiz has ten questions in total and the answering types vary in some questions.
+
+There are questions that may require the user to either choose from a list of answers, check multiple answers or type their own answer.
+
+This quiz is designed to be used by anyone who wants to check if they know their movies and to have fun!
+
+
+## Screenshots of the application
+
+Main screen:
+![Mainscrn](C:\Users\Jere\scrnsht\scrn1.png)
