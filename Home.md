@@ -7,6 +7,8 @@ The quiz has ten questions in total and the answering types vary in some questio
 
 There are questions that may require the user to either choose from a list of answers, check multiple answers or type their own answer.
 
+You can start the quiz by clicking the start button, answer the questions with the ready buttons and exit anytime with the cross button in the upper right corner.
+
 This quiz is designed to be used by anyone who wants to check if they know their movies and to have fun!
 
 ***
